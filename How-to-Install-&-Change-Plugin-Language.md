@@ -1,4 +1,5 @@
-1. Download the latest version of the plugin from https://github.com/Noisyfox/ACT.FFXIVTranslate/releases
+### 1. Download
+Download the latest version of the plugin from https://github.com/Noisyfox/ACT.FFXIVTranslate/releases
 
 ![Download](https://github.com/Noisyfox/ACT.FFXIVTranslate/blob/wiki/wiki/1-download.png)
 
@@ -7,7 +8,8 @@
 > The latest stable version is marked in a green 'Latest release' label. The latest version (include beta version) is the version with largest version number in file name.
 
 
-2. Extract all files inside the .7z archive
+## 2. Extract Archive
+Extract all files inside the .7z archive
 
 ![Extract](https://github.com/Noisyfox/ACT.FFXIVTranslate/blob/wiki/wiki/2-extract.png)
 
@@ -16,7 +18,8 @@
 > The _en-US_ folder contains the UI translation resource in English.
 
 
-3. Put those files under your **ACT installation directory**, where you can find the ACT's main executable file. Replace any existing files.
+## 3. Copy to Destination
+Put those files under your **ACT installation directory**, where you can find the ACT's main executable file. Replace any existing files.
 
 ![Copy](https://github.com/Noisyfox/ACT.FFXIVTranslate/blob/wiki/wiki/3-copy.png)
 
@@ -26,7 +29,8 @@
 
 > You **CAN** put the _ACT.FFXIVTranslate.dll_ in any place you like, but I **STRONGLY** recommend to put it inside the **ACT installation directory** too.
 
-4. Open ACT, add and enable _ACT.FFXIVTranslate.dll_ in Plugins -> Plugin Listing page.
+## 4. Activate Plugin
+Open ACT, add and enable _ACT.FFXIVTranslate.dll_ in Plugins -> Plugin Listing page.
 
 ![Activate](https://github.com/Noisyfox/ACT.FFXIVTranslate/blob/wiki/wiki/4.1-activate.png)
 
@@ -34,7 +38,8 @@
 
 ![Activated](https://github.com/Noisyfox/ACT.FFXIVTranslate/blob/wiki/wiki/4.2-activate.png)
 
-5. Go to the translate plugin settings page, select English, as shown below, and restart ACT
+## 5. Change Language
+Go to the translate plugin settings page, select English, as shown below, and restart ACT
 
 ![English](https://github.com/Noisyfox/ACT.FFXIVTranslate/blob/wiki/wiki/5.1-english.png)
 
@@ -42,4 +47,4 @@
 
 ![English](https://github.com/Noisyfox/ACT.FFXIVTranslate/blob/wiki/wiki/5.2-english.png)
 
-6. Enjoy!
+## 6. Enjoy!
